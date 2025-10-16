@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp-agentic-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Agentic Bot using OpenAI Agents SDK and whatsapp-web.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "openai",
+    "agents",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.6.1",
+    "openai": "^4.73.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}
